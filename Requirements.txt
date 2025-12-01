@@ -1,0 +1,2 @@
+SOlver: ZIMPL SCIP
+Python libraries: Pandas
